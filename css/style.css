@@ -226,15 +226,15 @@ a { color: inherit; }
 
 .phone-shot--back {
   position: absolute;
-  right: 0;
-  top: 10px;
-  opacity: 0.85;
+  right: -30px;
+  top: 0;
   transform: rotate(6deg);
 }
 
 .phone-shot--front {
   position: relative;
-  left: -20px;
+  left: -75px;
+  top: 20px;
   transform: rotate(-4deg);
 }
 
@@ -951,9 +951,9 @@ a { color: inherit; }
   .howto-grid { grid-template-columns: 1fr; }
   .hero { padding-top: 32px; }
   .band { padding: 32px 0; }
-  .phone-shot { width: 190px; }
-  .phone-shot--front { left: 0; }
-  .phone-shot--back { right: 20px; }
+  .phone-shot { width: 172px; }
+  .phone-shot--front { left: -62px; top: 14px; }
+  .phone-shot--back { right: -4px; }
 }
 
 /* ---------- For Physicians page ---------- */
